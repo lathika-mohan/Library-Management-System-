@@ -1,0 +1,11 @@
+This Library Management System is a console-based application developed using C++ programming language and Object-Oriented Programming (OOP) concepts. The project is designed to manage basic library operations in a simple and efficient way through a menu-driven interface.
+
+The system stores information about books such as book name, book ID, author name, and availability status. Initially, the program contains details of five predefined books, and users can also add new books dynamically during runtime. Each book is represented as an object of the `LibraryBook` class, which helps organize and manage data efficiently.
+
+The application provides several useful features for library management. Users can add new books, issue books, return issued books, search for books using book IDs, display details of a particular book, and display all available books in the library. The program also allows users to remove books from the system and check the total number of books currently stored. Additionally, it can display the number of books that are currently available and not issued.
+
+The issue and return operations are handled carefully using conditions to ensure valid transactions. For example, a book cannot be issued if it is already issued, and a returned book must have been previously issued. The program also prevents duplicate book IDs while adding new books.
+
+Vectors are used for dynamic storage, allowing the system to handle multiple books efficiently. Various functions are created to simplify tasks such as searching, displaying, deleting, and counting books. The project demonstrates the practical implementation of important C++ concepts including classes, objects, encapsulation, vectors, loops, conditional statements, functions, and dynamic data management.
+
+To improve the user experience, the application also includes a customized console theme with a colored background and styled interface, making the program more visually appealing and interactive.
